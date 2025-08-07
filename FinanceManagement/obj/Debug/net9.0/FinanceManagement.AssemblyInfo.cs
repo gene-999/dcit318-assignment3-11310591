@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinanceManagement")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+54edc483ccf84ac045802355b1b7bcf14c52073f")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinanceManagement")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinanceManagement")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
